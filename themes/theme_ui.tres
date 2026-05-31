@@ -1,0 +1,9 @@
+[gd_resource type="Theme" format=3 uid="uid://bwkfwe4pqudlg"]
+
+[ext_resource type="FontFile" uid="uid://sek63j3j1tmf" path="res://assets/fonts/MedievalSharp-Regular.ttf" id="1_8lnqq"]
+
+[resource]
+Label/colors/font_color = Color(1, 0.69411767, 0.3372549, 1)
+Label/colors/font_shadow_color = Color(0, 0, 0, 0.5254902)
+Label/font_sizes/font_size = 22
+Label/fonts/font = ExtResource("1_8lnqq")

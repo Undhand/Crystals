@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://c3ckwi6fg7tgh"]
+
+[ext_resource type="PackedScene" uid="uid://ddya4tie76w2e" path="res://scenes/ui_components/crystal_panel.tscn" id="1_6it1n"]
+[ext_resource type="Script" uid="uid://h8puc4s2yy5u" path="res://scripts/Debug/Debug.cs" id="2_swo0f"]
+
+[node name="GamePlay" type="Control" unique_id=1425803454]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1072854575]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Stats" type="PanelContainer" parent="VBoxContainer" unique_id=1754170243]
+custom_minimum_size = Vector2(0, 75)
+layout_mode = 2
+
+[node name="Enemy" type="PanelContainer" parent="VBoxContainer" unique_id=2108180676]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+
+[node name="Player" type="PanelContainer" parent="VBoxContainer" unique_id=1549471698]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+
+[node name="Crystals" type="PanelContainer" parent="VBoxContainer" unique_id=1350631217]
+layout_mode = 2
+
+[node name="CrystalPanel" parent="VBoxContainer/Crystals" unique_id=416970168 instance=ExtResource("1_6it1n")]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="PlayerCards" type="PanelContainer" parent="VBoxContainer" unique_id=66750183]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Debug" type="Node" parent="." unique_id=1434745951]
+script = ExtResource("2_swo0f")
+DebugLogEnabled = true

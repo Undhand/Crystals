@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://ddya4tie76w2e"]
+
+[ext_resource type="Texture2D" uid="uid://dx1r0wv5w6gw3" path="res://assets/ui/SPR_FantasyWarrior_Banner_09.png" id="1_g4a2k"]
+[ext_resource type="Script" uid="uid://wn1v0j6qqr5e" path="res://scripts/UI/CrystalPanel.cs" id="1_qyau3"]
+[ext_resource type="PackedScene" uid="uid://c3jc433q1q31a" path="res://scenes/ui_components/crystal_icon.tscn" id="2_ydkka"]
+[ext_resource type="Texture2D" uid="uid://d3mcqrwtvnhma" path="res://assets/icons/crystals/crystal_solar.png" id="3_rg8nk"]
+[ext_resource type="Texture2D" uid="uid://1ixgfuy7ndnj" path="res://assets/icons/crystals/crystal_lunar.png" id="4_v8nf7"]
+[ext_resource type="Texture2D" uid="uid://cq44y2m2vgmim" path="res://assets/icons/crystals/crystal_arcane.png" id="5_xwd6v"]
+[ext_resource type="Texture2D" uid="uid://bxsyjt13d8bbs" path="res://assets/icons/crystals/crystal_primordial.png" id="6_jn6ax"]
+[ext_resource type="Texture2D" uid="uid://b20448k0tkirj" path="res://assets/icons/crystals/crystal_divine.png" id="7_ee3o6"]
+[ext_resource type="Texture2D" uid="uid://b2oy56qf55qi5" path="res://assets/icons/crystals/crystal_neutral.png" id="8_3l0vk"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_g4a2k"]
+texture = ExtResource("1_g4a2k")
+
+[node name="CrystalPanel" type="PanelContainer" unique_id=2034215405]
+custom_minimum_size = Vector2(0, 110)
+offset_right = 517.0
+offset_bottom = 85.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_g4a2k")
+script = ExtResource("1_qyau3")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=144981609]
+layout_mode = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_right = 100
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=486814988]
+layout_mode = 2
+theme_override_constants/separation = 25
+
+[node name="CrystalIconSolar" parent="MarginContainer/HBoxContainer" unique_id=1666856034 instance=ExtResource("2_ydkka")]
+layout_mode = 2
+IconTexture = ExtResource("3_rg8nk")
+
+[node name="CrystalIconLunar" parent="MarginContainer/HBoxContainer" unique_id=887858423 instance=ExtResource("2_ydkka")]
+layout_mode = 2
+IconTexture = ExtResource("4_v8nf7")
+CrystalType = 2
+
+[node name="CrystalIconArcane" parent="MarginContainer/HBoxContainer" unique_id=2090933791 instance=ExtResource("2_ydkka")]
+layout_mode = 2
+IconTexture = ExtResource("5_xwd6v")
+CrystalType = 3
+
+[node name="CrystalIconPrimordial" parent="MarginContainer/HBoxContainer" unique_id=149769254 instance=ExtResource("2_ydkka")]
+layout_mode = 2
+IconTexture = ExtResource("6_jn6ax")
+CrystalType = 1
+
+[node name="CrystalIconDivine" parent="MarginContainer/HBoxContainer" unique_id=1018886817 instance=ExtResource("2_ydkka")]
+layout_mode = 2
+IconTexture = ExtResource("7_ee3o6")
+CrystalType = 4
+
+[node name="CrystalIconNeutral" parent="MarginContainer/HBoxContainer" unique_id=739726225 instance=ExtResource("2_ydkka")]
+layout_mode = 2
+IconTexture = ExtResource("8_3l0vk")
+CrystalType = 5

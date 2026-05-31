@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://c3jc433q1q31a"]
+
+[ext_resource type="Theme" uid="uid://bwkfwe4pqudlg" path="res://themes/theme_ui.tres" id="1_dw4v8"]
+[ext_resource type="Texture2D" uid="uid://x8r85hwj61qy" path="res://assets/ui/SPR_HUD_FantasyWarrior_Gradient_Vertical_Solid_01.png" id="2_kopwj"]
+[ext_resource type="Script" uid="uid://ddj3oi5b7wvqt" path="res://scripts/UI/CrystalIcon.cs" id="3_kopwj"]
+[ext_resource type="Texture2D" uid="uid://bfw5413mqj6vw" path="res://assets/ui/SPR_HUD_FantasyWarrior_Tracery_Box_03.png" id="3_rvp56"]
+[ext_resource type="Texture2D" uid="uid://bkp247p1vj7c1" path="res://assets/ui/SPR_FantasyWarrior_Frame_Box_20_Variant_01.png" id="4_ss825"]
+[ext_resource type="Texture2D" uid="uid://f2u60ag6hvn1" path="res://assets/ui/SPR_FantasyWarrior_Gem_08_Background_01.png" id="5_mwo63"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ydkka"]
+texture = ExtResource("2_kopwj")
+modulate_color = Color(0.105882354, 0.27058825, 0.39607844, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_m1pdj"]
+texture = ExtResource("3_rvp56")
+modulate_color = Color(0.05882353, 0.4, 0.6431373, 0.8)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hamla"]
+texture = ExtResource("4_ss825")
+
+[node name="CrystalIcon" type="PanelContainer" unique_id=1666856034 node_paths=PackedStringArray("TextureRect", "CountLabel")]
+custom_minimum_size = Vector2(75, 75)
+size_flags_horizontal = 0
+size_flags_vertical = 4
+theme = ExtResource("1_dw4v8")
+theme_override_styles/panel = SubResource("StyleBoxTexture_ydkka")
+script = ExtResource("3_kopwj")
+TextureRect = NodePath("MarginContainer4/CrystalIcon")
+CountLabel = NodePath("MarginContainer3/TextureRect/Label")
+
+[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=1174754889]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 14
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer2" unique_id=792458107]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_m1pdj")
+
+[node name="MarginContainer4" type="MarginContainer" parent="." unique_id=65973615]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="CrystalIcon" type="TextureRect" parent="MarginContainer4" unique_id=1813313231]
+layout_mode = 2
+expand_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1886038272]
+layout_mode = 2
+theme_override_constants/margin_left = -10
+theme_override_constants/margin_top = -8
+theme_override_constants/margin_right = -10
+theme_override_constants/margin_bottom = -21
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer" unique_id=1965791818]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_hamla")
+
+[node name="MarginContainer3" type="MarginContainer" parent="." unique_id=1417756283]
+layout_mode = 2
+theme_override_constants/margin_bottom = -16
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer3" unique_id=551287848]
+custom_maximum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+texture = ExtResource("5_mwo63")
+
+[node name="Label" type="Label" parent="MarginContainer3/TextureRect" unique_id=1727792961]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 14
+text = "99"
+horizontal_alignment = 1
+vertical_alignment = 1
